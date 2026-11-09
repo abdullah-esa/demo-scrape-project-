@@ -608,11 +608,6 @@ Run: `pytest test_scraper.py -v`
 
 ---
 
-## 📄 License
-
-Add your license here. For most scraping tools, **MIT** is a common choice. If you plan to publish, include a `LICENSE` file.
-
----
 
 ## 🙌 Contributing
 
